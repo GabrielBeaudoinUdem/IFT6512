@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Solutions de référence et valeur de l'aléa ($\text{VSS}$ et $\text{EVPI}$, forme extensive continue au $2^{\text{e}}$~étage)}
+\label{tab:vss_evpi_real}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llccc@{}}
+\toprule
+\textbf{Configuration / Décision} & \textbf{Symbole} & \textbf{Profit moyen} & \textbf{Écart à RP} & \textbf{Rapport à RP} \\
+\midrule
+Scénario moyen déterministe        & $\text{EV}$   & $182\,470\text{~GP}$ & --$^\dagger$                    & --$^\dagger$ \\
+Évaluation de EV sur $\mathcal{S}$ & $\text{EEV}$  & $128\,631\text{~GP}$ & $-3\,315\text{~GP}$   & $97{,}5\,\%$ \\
+Solution stochastique (recours)     & $\text{RP}$   & $131\,946\text{~GP}$ & Référence ($0$)       & $100{,}0\,\%$ \\
+Information parfaite (omniscient)   & $\text{WS}$   & $542\,986\text{~GP}$ & $+411\,040\text{~GP}$ & $411{,}5\,\%$ \\
+\midrule
+\textbf{Valeur de la solution stochastique} & $\mathbf{VSS}$  & $\mathbf{3\,315\text{~GP}}$   & \multicolumn{2}{c}{$\text{RP} - \text{EEV} \quad (+2{,}58\,\%\text{ face à EEV})$} \\
+\textbf{Valeur de l'information parfaite}   & $\mathbf{EVPI}$ & $\mathbf{411\,040\text{~GP}}$ & \multicolumn{2}{c}{$\text{WS} - \text{RP} \quad (+311{,}5\,\%\text{ face à RP})$} \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Portefeuilles d'ouverture sélectionnés ($K = 3$ cases, $B = 10\text{\,M~GP}$, $\lambda = 0$) :}} \\
+\multicolumn{2}{@{}l}{\textit{Solution déterministe ($\text{EV}$) :}} & \multicolumn{3}{l}{\emph{Air rune} ($50\,000$), \emph{Fire rune} ($50\,000$), \emph{Hill giant club} ($8$)} \\
+\multicolumn{2}{@{}l}{\textit{Solution stochastique ($\text{RP}$) :}}   & \multicolumn{3}{l}{\emph{Air rune} ($50\,000$), \emph{Gold necklace} ($18\,000$), \emph{Hill giant club} ($6$)} \\
+\bottomrule
+\multicolumn{5}{@{}p{\textwidth}@{}}{\footnotesize$^\dagger$ $\text{EV}$ est évaluée sur l'unique scénario moyen anticipé (non comparable directement à $\text{RP}$ sur $\mathcal{S}$).} \\
+\end{tabular*}
+\end{table}

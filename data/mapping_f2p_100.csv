@@ -1,0 +1,101 @@
+id,name,sector,sector_name,kappa,buy_limit,members
+561,Nature rune,1,S1: Runes & Munitions,0.02,18000,false
+560,Death rune,1,S1: Runes & Munitions,0.02,25000,false
+563,Law rune,1,S1: Runes & Munitions,0.02,18000,false
+564,Cosmic rune,1,S1: Runes & Munitions,0.02,18000,false
+562,Chaos rune,1,S1: Runes & Munitions,0.02,18000,false
+554,Fire rune,1,S1: Runes & Munitions,0.02,50000,false
+555,Water rune,1,S1: Runes & Munitions,0.02,50000,false
+556,Air rune,1,S1: Runes & Munitions,0.02,50000,false
+557,Earth rune,1,S1: Runes & Munitions,0.02,50000,false
+558,Mind rune,1,S1: Runes & Munitions,0.02,18000,false
+559,Body rune,1,S1: Runes & Munitions,0.02,18000,false
+849,Willow shortbow,1,S1: Runes & Munitions,0.02,18000,false
+890,Adamant arrow,1,S1: Runes & Munitions,0.02,11000,false
+888,Mithril arrow,1,S1: Runes & Munitions,0.02,7000,false
+886,Steel arrow,1,S1: Runes & Munitions,0.02,7000,false
+884,Iron arrow,1,S1: Runes & Munitions,0.02,7000,false
+882,Bronze arrow,1,S1: Runes & Munitions,0.02,7000,false
+314,Feather,1,S1: Runes & Munitions,0.02,30000,false
+841,Shortbow,1,S1: Runes & Munitions,0.02,18000,false
+843,Oak shortbow,1,S1: Runes & Munitions,0.02,18000,false
+451,Runite ore,2,"S2: Minerais, Lingots & Bois",0.02,4500,false
+2363,Runite bar,2,"S2: Minerais, Lingots & Bois",0.02,10000,false
+449,Adamantite ore,2,"S2: Minerais, Lingots & Bois",0.02,4500,false
+2361,Adamantite bar,2,"S2: Minerais, Lingots & Bois",0.02,10000,false
+447,Mithril ore,2,"S2: Minerais, Lingots & Bois",0.02,13000,false
+2359,Mithril bar,2,"S2: Minerais, Lingots & Bois",0.02,10000,false
+453,Coal,2,"S2: Minerais, Lingots & Bois",0.02,13000,false
+444,Gold ore,2,"S2: Minerais, Lingots & Bois",0.02,30000,false
+2357,Gold bar,2,"S2: Minerais, Lingots & Bois",0.02,10000,false
+440,Iron ore,2,"S2: Minerais, Lingots & Bois",0.02,13000,false
+2353,Steel bar,2,"S2: Minerais, Lingots & Bois",0.02,10000,false
+442,Silver ore,2,"S2: Minerais, Lingots & Bois",0.02,13000,false
+2355,Silver bar,2,"S2: Minerais, Lingots & Bois",0.02,10000,false
+2349,Bronze bar,2,"S2: Minerais, Lingots & Bois",0.02,10000,false
+438,Tin ore,2,"S2: Minerais, Lingots & Bois",0.02,13000,false
+436,Copper ore,2,"S2: Minerais, Lingots & Bois",0.02,13000,false
+434,Clay,2,"S2: Minerais, Lingots & Bois",0.02,13000,false
+1761,Soft clay,2,"S2: Minerais, Lingots & Bois",0.02,13000,false
+1515,Yew logs,2,"S2: Minerais, Lingots & Bois",0.02,12000,false
+1517,Maple logs,2,"S2: Minerais, Lingots & Bois",0.02,15000,false
+371,Raw swordfish,3,"S3: Nourriture, Potions & Prière",0.05,15000,false
+373,Swordfish,3,"S3: Nourriture, Potions & Prière",0.05,6000,false
+377,Raw lobster,3,"S3: Nourriture, Potions & Prière",0.05,15000,false
+379,Lobster,3,"S3: Nourriture, Potions & Prière",0.05,6000,false
+359,Raw tuna,3,"S3: Nourriture, Potions & Prière",0.05,15000,false
+361,Tuna,3,"S3: Nourriture, Potions & Prière",0.05,6000,false
+331,Raw salmon,3,"S3: Nourriture, Potions & Prière",0.05,15000,false
+329,Salmon,3,"S3: Nourriture, Potions & Prière",0.05,6000,false
+335,Raw trout,3,"S3: Nourriture, Potions & Prière",0.05,15000,false
+333,Trout,3,"S3: Nourriture, Potions & Prière",0.05,6000,false
+2297,Anchovy pizza,3,"S3: Nourriture, Potions & Prière",0.05,10000,false
+2289,Plain pizza,3,"S3: Nourriture, Potions & Prière",0.05,10000,false
+321,Raw anchovies,3,"S3: Nourriture, Potions & Prière",0.05,13000,false
+532,Big bones,3,"S3: Nourriture, Potions & Prière",0.05,3000,false
+526,Bones,3,"S3: Nourriture, Potions & Prière",0.05,3000,false
+245,Wine of zamorak,3,"S3: Nourriture, Potions & Prière",0.05,11000,false
+225,Limpwurt root,3,"S3: Nourriture, Potions & Prière",0.05,13000,false
+113,Strength potion(4),3,"S3: Nourriture, Potions & Prière",0.05,2000,false
+115,Strength potion(3),3,"S3: Nourriture, Potions & Prière",0.05,2000,false
+3008,Energy potion(4),3,"S3: Nourriture, Potions & Prière",0.05,2000,false
+1617,Uncut diamond,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,10000,false
+1601,Diamond,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,11000,false
+1619,Uncut ruby,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,10000,false
+1603,Ruby,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,13000,false
+1621,Uncut emerald,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,10000,false
+1605,Emerald,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,13000,false
+1623,Uncut sapphire,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,10000,false
+1607,Sapphire,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,13000,false
+1681,Diamond amulet (u),4,"S4: Gemmes, Joaillerie & Artisanat",0.05,10000,false
+1679,Ruby amulet (u),4,"S4: Gemmes, Joaillerie & Artisanat",0.05,10000,false
+1673,Gold amulet (u),4,"S4: Gemmes, Joaillerie & Artisanat",0.05,18000,false
+1654,Gold necklace,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,18000,false
+1635,Gold ring,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,18000,false
+1739,Cowhide,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,13000,false
+1741,Leather,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,13000,false
+1743,Hard leather,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,13000,false
+1135,Green d'hide body,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,125,false
+1099,Green d'hide chaps,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,125,false
+1065,Green d'hide vambraces,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,125,false
+1539,Steel nails,4,"S4: Gemmes, Joaillerie & Artisanat",0.05,13000,false
+1127,Rune platebody,5,S5: Équipements Rune & Boss F2P,0.08,70,false
+1079,Rune platelegs,5,S5: Équipements Rune & Boss F2P,0.08,70,false
+1093,Rune plateskirt,5,S5: Équipements Rune & Boss F2P,0.08,70,false
+1163,Rune full helm,5,S5: Équipements Rune & Boss F2P,0.08,70,false
+1201,Rune kiteshield,5,S5: Équipements Rune & Boss F2P,0.08,70,false
+1319,Rune 2h sword,5,S5: Équipements Rune & Boss F2P,0.08,70,false
+1333,Rune scimitar,5,S5: Équipements Rune & Boss F2P,0.08,70,false
+1373,Rune battleaxe,5,S5: Équipements Rune & Boss F2P,0.08,70,false
+1303,Rune longsword,5,S5: Équipements Rune & Boss F2P,0.08,70,false
+1289,Rune sword,5,S5: Équipements Rune & Boss F2P,0.08,70,false
+1275,Rune pickaxe,5,S5: Équipements Rune & Boss F2P,0.08,40,false
+1359,Rune axe,5,S5: Équipements Rune & Boss F2P,0.08,40,false
+2615,Rune platebody (g),5,S5: Équipements Rune & Boss F2P,0.08,8,false
+2617,Rune platelegs (g),5,S5: Équipements Rune & Boss F2P,0.08,8,false
+2619,Rune full helm (g),5,S5: Équipements Rune & Boss F2P,0.08,8,false
+2621,Rune kiteshield (g),5,S5: Équipements Rune & Boss F2P,0.08,8,false
+2653,Zamorak platebody,5,S5: Équipements Rune & Boss F2P,0.08,8,false
+2661,Saradomin platebody,5,S5: Équipements Rune & Boss F2P,0.08,8,false
+2669,Guthix platebody,5,S5: Équipements Rune & Boss F2P,0.08,8,false
+20756,Hill giant club,5,S5: Équipements Rune & Boss F2P,0.08,125,false

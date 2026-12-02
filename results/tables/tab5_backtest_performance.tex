@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Performances comparées des politiques en \emph{backtest} hors-échantillon ($29$~jours complets, $B_0 = 10\,\text{M~GP}$, $K = 3$ ; ratio journalier $\overline{\text{PnL}}/s$)}
+\label{tab:backtest_performance}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\textbf{Politique} & \textbf{$\text{NAV}_{29}$ finale} & \textbf{Profit net} & \textbf{$\overline{\text{PnL}}/s$ (j)} & \textbf{Pire perte} & \textbf{Objets reportés (/j)} \\
+\midrule
+1. Stochastique neutre (RP, $\lambda=0{,}0$) & 13\,882\,922 GP & $+$3\,882\,922 GP & 1{,}02 & $-$148\,713 GP & 0{,}34 \\
+2. Stochastique averse (CVaR, $\lambda=0{,}30$) & 12\,882\,177 GP & $+$2\,882\,177 GP & 1{,}55 & $-$32\,696 GP & 0{,}00 \\
+3. Déterministe valeur moyenne (EV) & 12\,988\,522 GP & $+$2\,988\,522 GP & 0{,}76 & $-$98\,135 GP & 0{,}17 \\
+\shortstack[l]{4. Benchmark naïf (profit espéré\\\quad par case sans absorption)} & 10\,652\,141 GP & $+$652\,141 GP & 0{,}08 & $-$594\,271 GP & 3{,}00 \\
+\bottomrule
+\end{tabular*}
+\end{table}
